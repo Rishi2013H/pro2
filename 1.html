@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Simple Error Handling</title>
+</head>
+<body>
+
+<h2>Try-Catch Example</h2>
+<p id="output"></p>
+
+<script>
+
+    let num = 10; // sahi variable
+
+    try {
+        let result = numbr + 5; // galat variable numbr (error)
+        document.getElementById("output").innerHTML = "Result = " + result;
+
+    } catch (error) {
+        // yahan error pakda jayega
+        document.getElementById("output").innerHTML =
+        "Error: " + error.message + "<br>Galti: 'numbr' ki jagah 'num' likhna tha.";
+    }
+
+</script>
+
+</body>
+</html>
